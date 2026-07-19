@@ -1,2 +1,4 @@
 # gayatri-demo
-This is my first demo repository.  Author- Gayatri Subhalaxmi
+This is my first demo repository. 
+<br>
+Author- Gayatri Subhalaxmi
